@@ -99,11 +99,13 @@ Earlier versions: [version 1](./hire-terms-v1.md) (22 June 2026).
 
 This clause applies when the Delivery Address is outside Great Britain.
 
-8.1 You are the importer of the Equipment and of anything you buy with the hire. You pay any duty, import VAT and customs charges, in both directions.
+8.1 You are the importer of the Equipment, and of anything you buy with the hire, into the country of the Delivery Address. You pay any duty, import VAT and customs charges there.
 
-8.2 You give us an email address and mobile number for the carrier's customs contact.
+8.2 When you return the Equipment, you ship it with PEBL named as importer into the UK, using the details we give you at the time (our EORI and the export reference), so that we can claim returned goods relief. Any customs charges on the return are your cost.
 
-8.3 Carriage and insurance in transit are charged at cost, as stated on your Hire Confirmation.
+8.3 You give us an email address and mobile number for the carrier's customs contact.
+
+8.4 Carriage and insurance in transit are charged at cost, as stated on your Hire Confirmation.
 
 ## 9. Use, deployment and care
 

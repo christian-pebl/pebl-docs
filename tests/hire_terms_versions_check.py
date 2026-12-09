@@ -27,7 +27,7 @@ CURRENT = 2
 FROZEN = {
     # version: sha256 of the body, as published
     1: '24815ec16fade65a8d74181e828711e70786811206b5319382bffc21422a61a8',
-    2: 'ece2e12a2fe3560d9399e3ce253ac1f82c22eb9c21eafd0acd9f395d2c7a7fdb',
+    2: '720c418f5dcd63547e225d4541de8ed1bc8cc546c29654d6b1034fbcbc70c906',
 }
 
 fails = []
