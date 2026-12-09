@@ -1,163 +1,207 @@
 ---
 title: Hire Terms and Conditions
-description: The standard terms that apply when you hire PEBL kit, including care, tamper seals, loss and damage, and liability.
+description: The standard terms that apply when you hire PEBL kit, including the hire period, payment, care, loss and damage, and liability.
 sidebar_position: 1
 ---
 
 # Hire Terms and Conditions
 
-These Hire Terms and Conditions ("Terms") govern the hire of equipment from Plant Ecology Beyond Land (PEBL) CIC ("PEBL", "we", "us"). They apply to every hire unless we agree otherwise in writing.
+These Hire Terms and Conditions ("Terms") govern the hire of equipment from Plant Ecology Beyond Land (PEBL) CIC, company number 12076622, of 29 Glan Yr Afon Road, Sketty, Swansea, SA2 9JA, United Kingdom ("PEBL", "we", "us").
 
-**Effective date:** 22 June 2026
+**Version:** 2
+
+**Effective date:** 11 December 2026
 
 :::info[These Terms plus your Hire Confirmation]
-The specific equipment, hire period and charges for your hire are set out in a **Hire Confirmation** that we issue to you. The Hire Confirmation and these Terms together form the agreement between us. Placing a hire order, or signing the Hire Confirmation, means you accept these Terms.
+The equipment, hire period, charges and delivery address for your hire are set out in a **Hire Confirmation** that we send you. This is usually a link to a hire page on our website, or a hire agreement document. The Hire Confirmation and these Terms together form the agreement between us. Where they differ, the Hire Confirmation wins.
 :::
+
+Earlier versions: [version 1](./hire-terms-v1.md) (22 June 2026).
 
 ## 1. Definitions
 
-* **Equipment**: the PEBL kit listed on your Hire Confirmation, including any accessories, cables and cases supplied with it.
-* **Hire Period**: the period stated on your Hire Confirmation, including any agreed extension.
+* **Equipment**: the PEBL kit listed as hired on your Hire Confirmation, including any accessories, cables and cases supplied with it. Anything the Hire Confirmation says you buy or keep (for example a mounting kit) is not Equipment.
+* **Hire Confirmation**: the document or web page we send you that sets out your hire, with its reference.
+* **Hire Period**: the number of months stated on your Hire Confirmation, from the Start Date (clause 4), plus any agreed extension.
 * **Hire Fee**: the charges for the hire stated on your Hire Confirmation.
-* **Hirer** ("you", "your"): the person or organisation named as hirer on the Hire Confirmation.
+* **Hirer** ("you", "your"): the organisation named as hirer when the hire is accepted.
+* **Site**: where you will deploy the Equipment, as you tell us when you accept, or another site you tell us about in writing.
+* **Delivery Address**: the address on your Hire Confirmation, or another address you confirm to us in writing before we dispatch.
+* **In writing** includes email.
 
-## 2. The Equipment
+## 2. Making the agreement
 
-2.1 We agree to hire the Equipment to you for the Hire Period.
+2.1 We hire to businesses and other organisations, not to individuals acting for themselves. If you want to hire as an individual, please contact us first.
 
-2.2 Unless your Hire Confirmation says otherwise, hire does not include mooring or deployment hardware. We can supply mooring separately by written agreement, which may carry additional charges.
+2.2 You accept a Hire Confirmation either on our website, by ticking to accept these Terms and typing your name, or by signing a hire agreement document. You agree that your typed name, with your tick, is your signature, in the same way as a signature on paper.
 
-2.3 We will supply the Equipment in working order and with the instructions needed to operate it. We may provide instructions in writing, by video call, or both.
+2.3 The person who accepts confirms that they are authorised to do so for the Hirer.
 
-## 3. Hire Period and extensions
+2.4 The agreement is made when we confirm your acceptance in writing. Before we confirm, we check that the details you accepted match the Hire Confirmation we sent. If anything differs, or if your comments ask for a change, we will tell you, and nothing is agreed until we confirm in writing.
 
-3.1 The Hire Period begins and ends on the dates stated on your Hire Confirmation.
+2.5 A Hire Confirmation can be accepted only until the date shown on it. After that, please ask us for a new one.
 
-3.2 You may extend the Hire Period only by written agreement with us. Email is acceptable. Extensions may carry additional charges.
+## 3. The Equipment
 
-## 4. Charges, VAT and payment
+3.1 We will supply the Equipment in working order, with the instructions needed to deploy and service it. We may give instructions in writing, by video call, or both.
 
-4.1 The Hire Fee, any VAT, and any shipping charges are stated on your Hire Confirmation.
+3.2 Equipment is production stock running a released firmware version. We bench test each unit and record the result before we dispatch it. We never hire out prototypes.
 
-4.2 Unless we agree otherwise in writing, the Hire Fee is payable within 30 days of the invoice date.
+3.3 Unless your Hire Confirmation says otherwise, the Equipment does not include mooring, weights, poles, frames or any other way of attaching it to lines or structures. You are responsible for the suitability of your own attachment and mooring (clause 9.3).
 
-4.3 We may charge interest on late payment at the statutory rate for business debts.
+3.4 Your Hire Confirmation states the CE marking status of the Equipment.
 
-## 5. Delivery, title and return
+## 4. Hire Period and extensions
 
-5.1 We will arrange delivery to the address on your Hire Confirmation.
+4.1 The Start Date is the earlier of: (a) the date you first place any of the Equipment in the water; and (b) 60 days after delivery. We can agree a later Start Date in writing.
 
-5.2 Title to the Equipment stays with PEBL at all times. You do not own the Equipment and must not sell, pledge, sub-hire or part with possession of it.
+4.2 Please tell us the date in 4.1(a) in writing within 3 working days.
 
-5.3 You must return the Equipment by the return date on your Hire Confirmation, using a tracked and insured service. Please contact us for the return address before you ship.
+4.3 The minimum hire is three months.
 
-5.4 Unless we agree otherwise, you are responsible for return packaging and carriage costs, and must package the Equipment securely to prevent damage in transit.
+4.4 You may extend the Hire Period by agreement in writing. Unless we agree otherwise, an extension runs month by month at our standard hire rate when the extension starts, invoiced monthly in advance, and either of us may end it on one month's notice in writing.
 
-## 6. Risk and insurance
+## 5. Charges, VAT and payment
 
-6.1 Risk in the Equipment passes to you on delivery and stays with you until we confirm safe receipt of the returned Equipment.
+5.1 The Hire Fee and any carriage, insurance and VAT are stated on your Hire Confirmation.
 
-6.2 While risk is with you, you should insure the Equipment for its full replacement value. If you choose not to insure it, you remain responsible for it under clause 10. We may ask for evidence of insurance.
+5.2 Unless your Hire Confirmation says otherwise, we invoice the Hire Fee when the agreement is made. You pay it by bank transfer within 14 days of the invoice date, and in any event before we dispatch. Our bank details are on our invoice only.
 
-## 7. Use, deployment and care
+5.3 The Hire Fee is not refundable, except under clause 12.
 
-7.1 You will use the Equipment only for lawful marine and environmental monitoring, and in line with the instructions we provide.
+5.4 We may charge interest on late payment at the statutory rate for business debts.
 
-7.2 You are responsible for your own deployment and recovery of the Equipment, and for making sure suitably competent people carry this out.
+5.5 VAT is added at the rate that applies, unless your Hire Confirmation says it is not charged. If you are a business outside the UK and we do not charge UK VAT, you account for any VAT due in your country and give us your VAT number.
 
-7.3 You must take all reasonable care of the Equipment. This includes keeping it clean and secure, preventing unauthorised access, and operating it within any stated environmental or usage limits (for example the depth rating in the specification).
+5.6 Discounted rates. If your Hire Confirmation shows a community-benefit rate, you confirm that: (a) you are a constituted not-for-profit (a charity, CIC, community benefit society, school or cadet unit); (b) you pay from your own account; and (c) the Equipment is for your own purposes, and is not hired for or used to deliver a commercial contract for someone else. If any of these stops being true, we may charge the difference to our standard rate. A fleet rate applies only to the number of units stated on your Hire Confirmation.
 
-## 8. Tamper seals and no disassembly
+## 6. Option to buy
 
-8.1 You must not (and must not let anyone else) open, modify, repair, disassemble, reverse-engineer or tamper with the Equipment without our prior written consent.
+6.1 You may buy any hired unit at any time during the Hire Period, at the price stated on your Hire Confirmation or, if none is stated, our list price for it on the date you buy, plus any VAT that applies.
 
-:::warning[Tamper seals]
-The Equipment is supplied with tamper-evident seals (amalgamating tape) on its external fasteners. These seals must not be removed, broken or interfered with.
+6.2 If you buy within six months of the Start Date, all hire charges you have paid for that unit for up to the first six months (excluding VAT) come off the purchase price.
 
-If a seal is broken or degraded through normal wear during deployment, you must tell us in writing within 48 hours of finding it, with photos of the affected seal and a description of what happened.
-:::
+6.3 Title and risk in a unit you buy pass to you when we receive the purchase price in full. Any mounting kit supplied with the hire for that unit becomes yours at no extra charge.
 
-8.2 If a seal is found broken, damaged or missing when the Equipment is returned, and you have not reported it under clause 8.1, we will treat this as evidence of unauthorised tampering or disassembly.
+## 7. Delivery, title and return
 
-8.3 In that event we may: (a) charge the full replacement cost of the Equipment; (b) end the hire immediately; and (c) pursue any other legal remedy available to us, including in relation to our designs and intellectual property.
+7.1 We will arrange delivery to the Delivery Address, within the lead time on your Hire Confirmation, counted from when the agreement is made and the Hire Fee is paid. Carriage is as stated on your Hire Confirmation.
 
-## 9. Intellectual property
+7.2 Title to the Equipment stays with PEBL at all times, except under clause 6.3. You do not own it and must not sell, pledge, sub-hire or part with possession of it.
 
-9.1 All intellectual property rights in the Equipment, including its design, hardware, firmware, software and documentation, remain our exclusive property.
+7.3 You must return the Equipment within 14 days of the end of the Hire Period, to the address we give you at the time, using a tracked and insured service. The Equipment contains lithium cells, so it must travel by road or ferry only, never by air.
 
-9.2 You must not reverse-engineer, disassemble, decompile, copy, photograph the internal components of, or try to derive the design or manufacturing process of any part of the Equipment.
+7.4 Return packaging, carriage and insurance are your cost. Please pack the Equipment securely to prevent damage in transit.
 
-9.3 You must not use anything learned from the Equipment to develop, manufacture, or help develop or manufacture, any competing or similar product.
+7.5 Please return the Equipment cleaned of marine growth as far as reasonably practical. Normal wear and biofouling are not treated as damage.
 
-## 10. Loss and damage
+## 8. Hires outside Great Britain
 
-10.1 You are responsible for any loss, theft, destruction or damage to the Equipment while risk is with you, however caused, except to the extent caused by our negligence in preparing or packaging it before delivery.
+This clause applies when the Delivery Address is outside Great Britain.
 
-10.2 If any Equipment is lost, stolen, destroyed or damaged beyond reasonable repair, you will reimburse us for its full replacement cost, including shipping, any taxes or duties, and reasonable administrative costs.
+8.1 You are the importer of the Equipment, and of anything you buy with the hire, into the country of the Delivery Address. You pay any duty, import VAT and customs charges there.
 
-10.3 If the Equipment is damaged but repairable, you will reimburse us for the full cost of repair, including parts, labour, calibration or testing, and shipping.
+8.2 When you return the Equipment, you ship it with PEBL named as importer into the UK, using the details we give you at the time (our EORI and the export reference), so that we can claim returned goods relief. Any customs charges on the return are your cost.
 
-10.4 We will tell you about any loss or damage we identify and give you reasonable evidence of the repair or replacement cost, such as a supplier quote or invoice.
+8.3 You give us an email address and mobile number for the carrier's customs contact.
 
-:::note[Replacement values]
-The replacement value for your Equipment is the current published price for that product, and is confirmed on your Hire Confirmation or at the time of any claim.
-:::
+8.4 Carriage and insurance in transit are charged at cost, as stated on your Hire Confirmation.
 
-## 11. Condition reporting
+## 9. Use, deployment and care
 
-11.1 We may record the condition of the Equipment with photographs before we ship it.
+9.1 You will use the Equipment only for lawful marine and environmental monitoring, and in line with our instructions.
 
-11.2 We encourage you to photograph the Equipment on arrival and again before you return it. This helps both of us tell pre-existing wear apart from any damage during the Hire Period.
+9.2 You will deploy the Equipment at the Site.
 
-## 12. Late return and non-return
+9.3 You are responsible for deployment, attachment, servicing and recovery, for your own attachment and mooring, for any consents or permissions needed, and for making sure suitably competent people carry out the deployment. People acting for you may handle the Equipment, and you stay responsible to us for them as for yourself.
 
-12.1 If you return the Equipment late without an agreed extension, we may charge an additional hire fee for each day (or part day) until we receive it, at the daily rate implied by your Hire Fee.
+9.4 You must take all reasonable care of the Equipment, keep it clean and secure, and operate it within the limits in the instructions and the specification (for example its depth rating).
 
-12.2 If the Equipment is not returned within 14 days of the return date and you have not contacted us, we may treat it as a total loss and charge the full replacement cost under clause 10.
+9.5 You will tell us within 3 working days if any Equipment is lost, detached, damaged or stops recording, and will make reasonable efforts to recover any Equipment lost at sea.
 
-## 13. Support
+## 10. No opening or tampering, and our designs
 
-13.1 We are happy to provide additional support with deployment by email, phone or video call, in kind (at no extra charge), subject to reasonable availability.
+10.1 You must not (and must not let anyone else) open, modify, repair, disassemble or tamper with the Equipment without our prior written consent, except for the routine servicing described in the instructions. Nothing may be fixed to the camera window without our written agreement.
 
-13.2 This support does not transfer deployment responsibility to us, and does not mean we supervise the deployment or accept its risk.
+10.2 Where the Equipment carries tamper-evident seals, they must not be removed or broken. If a seal is broken or worn during deployment, tell us in writing within 48 hours of finding it, with photos. A broken seal found on return that you have not reported is treated as evidence of tampering.
 
-## 14. Data and outputs
+10.3 All intellectual property in the Equipment, including its design, hardware, firmware, software and documentation, stays ours. You must not reverse-engineer, decompile or copy any part of it, or use what you learn from it to develop or help develop a competing product.
 
-14.1 Unless we agree otherwise in writing, all data you collect using the Equipment is yours.
+## 11. Risk, loss, damage and insurance
 
-14.2 You may acknowledge PEBL in public communications and on social media about your use of the Equipment, where appropriate (for example "Equipment supplied by PEBL"), subject to your own policies.
+11.1 Risk in the Equipment passes to you on delivery and stays with you until we confirm safe receipt of the returned Equipment in writing.
+
+11.2 You are responsible for any loss, theft, destruction or damage to the Equipment while risk is with you, however caused (including loss at sea or failure of your attachment), except to the extent caused by our negligence.
+
+11.3 If any Equipment is lost, stolen, destroyed or damaged beyond reasonable repair, you will pay us its replacement value. This is our list price for that product on the date of the loss, plus any VAT that applies. Hire charges you have already paid for that unit come off the replacement value on the same basis as clause 6.2.
+
+11.4 If the Equipment is damaged but repairable, you will pay us the reasonable cost of repair (parts, labour, calibration, testing and shipping). We will give you evidence, such as a supplier quote or invoice.
+
+11.5 You are responsible for making sure your own insurance covers your liability under this clause 11 for the full replacement value, including loss at sea. We may ask for evidence of insurance.
+
+11.6 We may photograph the Equipment before we dispatch it. We encourage you to photograph it on arrival and again before you return it.
+
+## 12. Faults
+
+12.1 If a unit stops working in normal use during the Hire Period, for a reason other than your handling, your attachment or loss (clause 11), tell us under clause 9.5. We will use reasonable efforts to repair or replace it as soon as practicable after you make it available to us.
+
+12.2 The Hire Period for that unit is extended, at no extra charge, by the days between your notice and the day a working unit is back with you.
+
+12.3 If we cannot repair or replace the unit within 30 days of receiving it, we will refund the monthly hire rate on your Hire Confirmation, plus any VAT you paid on it, for each full month of the Hire Period then remaining for that unit.
+
+## 13. Late return and non-return
+
+13.1 If you return the Equipment after the 14 days in clause 7.3 without an agreed extension, we may charge hire for each extra day at the daily rate implied by your monthly hire rate, until we receive it.
+
+13.2 If the Equipment has not been returned 30 days after the end of the Hire Period and you have not contacted us, we may treat it as lost and charge its replacement value under clause 11.3.
+
+## 14. Data, support and confidentiality
+
+14.1 All data you collect with the Equipment is yours.
+
+14.2 We will answer short technical questions by email, phone or video call at no charge, subject to reasonable availability. This does not transfer deployment responsibility to us, and does not mean we supervise the deployment or accept its risk.
+
+14.3 We will keep your site details, study design and unpublished results confidential unless you agree otherwise in writing.
+
+14.4 Footage and case study. This clause applies only when your Hire Confirmation says so. (a) You will give us a copy of the footage recorded with the Equipment, and grant us a non-exclusive, royalty-free, perpetual licence to use it for research and product development, including training and testing image recognition models. We will not publish the footage, or any site location or results, without your prior written approval. (b) Within 30 days of the end of the Hire Period, you will send a few deployment photos or videos and a short paragraph about your project for a joint case study, and approve the final text before we publish it. (c) These are agreed collaboration terms. They are never a condition of the hire rate.
 
 ## 15. Our warranty and liability
 
-15.1 We warrant that, at the time we dispatch it, the Equipment will be in working order (subject to reasonable wear and tear) and consistent with the instructions we supply.
+15.1 We warrant that, when we dispatch it, the Equipment will be in working order, tested by us, and consistent with the instructions we supply.
 
 15.2 Other than as set out in these Terms, the Equipment is hired "as is", and we do not guarantee that it is fit for any particular purpose of yours.
 
-15.3 Nothing in these Terms limits or excludes our liability for death or personal injury caused by negligence, for fraud, or for anything else that cannot be limited or excluded by law.
+15.3 Nothing in these Terms limits or excludes liability for death or personal injury caused by negligence, for fraud, or for anything else that cannot be limited or excluded by law.
 
 15.4 Subject to clause 15.3, we are not liable for any indirect or consequential loss, loss of data, or loss of profit arising from the hire or use of the Equipment.
 
 15.5 Subject to clause 15.3, our total liability under the agreement will not exceed the Hire Fee you have paid.
 
-## 16. Termination
+## 16. Ending the agreement
 
 16.1 Either of us may end the agreement immediately by written notice if the other commits a material breach that is not put right within 14 days of a written request to do so.
 
-16.2 We may end the agreement immediately by written notice if you breach clause 7 (Use, deployment and care), clause 8 (Tamper seals) or clause 9 (Intellectual property).
+16.2 We may end the agreement immediately by written notice if you breach clause 9 (Use, deployment and care) or clause 10 (No opening or tampering, and our designs).
 
-16.3 When the agreement ends, you must stop using the Equipment and return it under clause 5. Clauses 6 to 10 continue to apply until we confirm safe receipt.
+16.3 When the agreement ends, you must stop using the Equipment and return it under clause 7. Clauses 7, 9, 10 and 11 continue to apply until we confirm safe receipt.
 
 ## 17. Force majeure
 
 Neither of us is liable for delay or failure to perform caused by events beyond reasonable control, including severe weather, transport disruption or acts of government, provided we tell the other as soon as we reasonably can.
 
-## 18. Governing law
+## 18. Records
 
-The agreement is governed by the laws of England and Wales, and the courts of England and Wales have exclusive jurisdiction.
+18.1 When you accept on our website, we keep a record of the details you entered, the Hire Confirmation you accepted, the version of these Terms, and the date and time. We send you a copy on request.
+
+18.2 The agreement is in English.
 
 ## 19. Changes to these Terms
 
-We may update these Terms from time to time. The version that applies to your hire is the one in force on the date of your Hire Confirmation.
+We may update these Terms from time to time. The version that applies to your hire is the one stated on your Hire Confirmation, or if none is stated, the one in force on the date the agreement is made. Each version stays published at its own address, unchanged.
+
+## 20. Governing law
+
+The agreement is governed by the laws of England and Wales, and the courts of England and Wales have exclusive jurisdiction.
 
 ## Questions?
 

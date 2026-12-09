@@ -17,7 +17,7 @@ The terms and policies that apply to PEBL kit, whether you are buying it, hiring
 * **[Software Licence](./software-licence.md)** covers the PEBL App, the web portal and the firmware in your kit.
 
 :::info[How hire works]
-The Hire Terms are the standard terms that apply to every hire. The specific kit, hire period and charges for your hire are set out in a separate **Hire Confirmation** that PEBL issues to you, which refers to these standard terms. Placing a hire order means you accept the Hire Terms.
+The Hire Terms are the standard terms that apply to every hire. The specific kit, hire period and charges for your hire are set out in a separate **Hire Confirmation** that PEBL sends you, usually as a link to a hire page on our website. You accept the Hire Confirmation and the Hire Terms together on that page, and the hire is agreed when we confirm your acceptance by email.
 :::
 
 These pages use the PEBL SubCam as the worked example. The same terms apply to other PEBL kit unless your order or Hire Confirmation says otherwise.
