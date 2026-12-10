@@ -33,7 +33,7 @@ The SubCam works by natural light, so the water and the time of day matter.
 * **Turbid or low light.** Visibility, not the camera, is usually the limit. Place the camera closer to your subject, and try **HDR mode** for high-contrast scenes such as a bright surface above a dark seabed.
 * **Battery and storage.** Both are used by recording. The Schedule screen shows a live estimate, so you can balance how much you capture against the up-to-15-hour battery and the SD card. Smart Capture can spread recordings across daylight for you.
 
-See [Configure](../pebl-app/configure.md) and [Schedule](../pebl-app/schedule.md) in the PEBL App guide for these settings.
+See [Configure](../pebl-app/configure.md) and [Schedule](../pebl-app/schedule.md) in the PEBL App guide for these settings. For schedule times that suit your area and deploy date, see the [Schedule field guide](./schedule-field-guide.mdx).
 
 ## Biofouling and deployment length
 

@@ -1,0 +1,796 @@
+/**
+ * Schedule field guide. Colours come from the site theme (src/css/custom.css); dark mode swaps the variables
+ * below. The layout follows the width of the guide itself (container queries), so it suits phones and laptops.
+ * The two water types differ in lightness as well as by position (murky sits inside clear) and are labelled in
+ * text, so nothing depends on telling two colours apart.
+ */
+
+.root {
+  --fg-ink: var(--pebl-navy);
+  --fg-muted: rgb(23 37 42 / 0.72);
+  --fg-line: var(--pebl-line-on-light);
+  --fg-divider: rgb(23 37 42 / 0.1);
+  --fg-card: #fff;
+  --fg-tint: var(--pebl-light-teal);
+  --fg-accent: var(--pebl-dark-teal);
+  --fg-on-accent: #fff;
+  --fg-icon-tint: var(--pebl-light-teal);
+  --fg-bar-clear: var(--pebl-teal);
+  --fg-bar-murky: var(--pebl-dark-teal);
+  --fg-grid: rgb(23 37 42 / 0.12);
+  --fg-sea: var(--pebl-light-teal);
+  --fg-shaft: rgb(255 255 255 / 0.75);
+  --fg-seabed: var(--pebl-teal);
+  --fg-path-high: var(--pebl-dark-teal);
+  --fg-cam: var(--pebl-navy);
+  --fg-lens: var(--pebl-light-teal);
+  --fg-tick-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  container-type: inline-size;
+  max-width: 60rem;
+  margin-bottom: 1.5rem;
+}
+
+[data-theme='dark'] .root {
+  --fg-ink: #fff;
+  --fg-muted: rgb(255 255 255 / 0.75);
+  --fg-line: var(--pebl-line-on-dark);
+  --fg-divider: rgb(255 255 255 / 0.14);
+  --fg-card: var(--pebl-surface-raised);
+  --fg-tint: rgb(58 175 169 / 0.16);
+  --fg-accent: var(--pebl-teal);
+  --fg-on-accent: var(--pebl-navy);
+  --fg-icon-tint: var(--pebl-dark-teal);
+  --fg-bar-clear: var(--pebl-teal);
+  --fg-bar-murky: var(--pebl-light-teal);
+  --fg-grid: rgb(255 255 255 / 0.14);
+  --fg-sea: rgb(58 175 169 / 0.18);
+  --fg-shaft: rgb(255 255 255 / 0.12);
+  --fg-seabed: var(--pebl-dark-teal);
+  --fg-path-high: var(--pebl-light-teal);
+  --fg-cam: var(--pebl-light-teal);
+  --fg-lens: var(--pebl-teal);
+  --fg-tick-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='%2317252a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.root .lead {
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- the picture ---------- */
+
+.hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 210px;
+  margin: 0.25rem 0 1.75rem;
+}
+.sea { fill: var(--fg-sea); }
+.surface { fill: none; stroke: var(--pebl-teal); stroke-width: 2.5; }
+.shaft { fill: var(--fg-shaft); }
+.seabed { fill: var(--fg-seabed); }
+.pathLow { fill: none; stroke: var(--pebl-teal); stroke-width: 2.5; stroke-dasharray: 3 7; stroke-linecap: round; }
+.pathHigh { fill: none; stroke: var(--fg-path-high); stroke-width: 7; stroke-linecap: round; }
+.sun { fill: var(--pebl-teal); }
+.rays { fill: none; stroke: var(--pebl-teal); stroke-width: 3; stroke-linecap: round; }
+.legs { fill: none; stroke: var(--fg-cam); stroke-width: 3; stroke-linecap: round; }
+.cam { fill: var(--fg-cam); }
+.lens { fill: var(--fg-lens); }
+
+.fillTint { fill: var(--fg-icon-tint); }
+.fillTeal { fill: var(--pebl-teal); }
+.fillAccent { fill: var(--fg-accent); }
+.fillCard { fill: var(--fg-card); }
+
+/* ---------- sections and cards ---------- */
+
+.section {
+  margin: 0 0 2.25rem;
+}
+
+.root .h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  margin: 0 0 0.9rem;
+}
+
+.num {
+  display: inline-grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: var(--fg-accent);
+  color: var(--fg-on-accent);
+  font-size: 1.05rem;
+  font-weight: 600;
+  flex: none;
+}
+
+.card {
+  border: 1px solid var(--fg-line);
+  border-radius: 14px;
+  padding: 1rem 0.9rem;
+  background: var(--fg-card);
+}
+
+/* ---------- controls ---------- */
+
+.controls {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: 'area area' 'date days' 'water water';
+}
+.fArea { grid-area: area; }
+.fDate { grid-area: date; }
+.fDays { grid-area: days; }
+.fWater { grid-area: water; }
+
+.field {
+  min-width: 0;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 1.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.35rem;
+}
+
+.control {
+  display: block;
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 0.8rem;
+  border: 1.5px solid var(--fg-line);
+  border-radius: 10px;
+  background: var(--fg-card);
+  color: var(--fg-ink);
+  font: inherit;
+  font-size: 1rem;
+}
+.control:focus-visible,
+.stepper:focus-within,
+.segBtn:focus-visible,
+.i:focus-visible,
+.box:focus-visible {
+  outline: 2px solid var(--fg-accent);
+  outline-offset: 2px;
+}
+.stepInput:focus-visible,
+.stepBtn:focus-visible {
+  outline: none;
+}
+.stepBtn:focus-visible {
+  background: var(--fg-accent);
+  color: var(--fg-on-accent);
+}
+[data-theme='dark'] .control,
+[data-theme='dark'] .stepInput {
+  color-scheme: dark;
+}
+
+.selectWrap {
+  position: relative;
+}
+.selectWrap .control {
+  appearance: none;
+  padding-right: 2.4rem;
+  text-overflow: ellipsis;
+}
+.chev {
+  position: absolute;
+  right: 0.8rem;
+  top: 50%;
+  width: 1rem;
+  height: 1rem;
+  margin-top: -0.5rem;
+  color: var(--fg-accent);
+  pointer-events: none;
+}
+
+.stepper {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem;
+  height: 2.75rem;
+  border: 1.5px solid var(--fg-line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--fg-card);
+}
+.stepBtn {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--fg-tint);
+  color: var(--fg-ink);
+  cursor: pointer;
+}
+.stepBtn svg {
+  width: 1rem;
+  height: 1rem;
+}
+.stepInput {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fg-ink);
+  text-align: center;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.stepInput::-webkit-outer-spin-button,
+.stepInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.seg {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  height: 2.75rem;
+  border: 1.5px solid var(--fg-accent);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.segBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 0;
+  padding: 0 0.5rem;
+  border: 0;
+  background: var(--fg-card);
+  color: var(--fg-ink);
+  font: inherit;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.segBtn + .segBtn {
+  border-left: 1.5px solid var(--fg-accent);
+}
+.segBtn[aria-pressed='true'] {
+  background: var(--fg-accent);
+  color: var(--fg-on-accent);
+  font-weight: 700;
+}
+.segBtn svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+}
+
+.root .hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+
+/* the "i" buttons and what they open */
+
+.i {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 1.5px solid var(--fg-accent);
+  border-radius: 50%;
+  background: var(--fg-card);
+  color: var(--fg-accent);
+  font: 700 0.8rem/1 var(--ifm-heading-font-family);
+  letter-spacing: 0;
+  flex: none;
+  cursor: pointer;
+}
+.i::before {
+  content: '';
+  position: absolute;
+  inset: -0.5rem;
+}
+.i[aria-expanded='true'] {
+  background: var(--fg-accent);
+  color: var(--fg-on-accent);
+}
+
+.more {
+  margin: 0.6rem 0 0.2rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  background: var(--fg-tint);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.more[hidden] {
+  display: none;
+}
+
+/* ---------- the result ---------- */
+
+.result {
+  margin-top: 1.1rem;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 0 0.75rem;
+  border-radius: 12px;
+  background: var(--fg-tint);
+}
+.tile {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  grid-template-areas: 'icon name value' 'icon sub value';
+  column-gap: 0.65rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--fg-divider);
+}
+.tile:first-child {
+  border-top: 0;
+}
+.tile .icon {
+  grid-area: icon;
+}
+.icon {
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  color: var(--fg-ink);
+  flex: none;
+}
+.icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.tileName {
+  grid-area: name;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.tileValue {
+  grid-area: value;
+  padding-left: 0.5rem;
+  text-align: right;
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.tileSub {
+  grid-area: sub;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  color: var(--fg-muted);
+}
+
+.day {
+  margin: 1rem 0 0.6rem;
+}
+.dayTrack {
+  position: relative;
+  height: 2.6rem;
+  border-bottom: 1.5px solid var(--fg-ink);
+}
+.dayWin {
+  position: absolute;
+  bottom: 0;
+  height: 1.7rem;
+  border: 1.5px solid var(--fg-accent);
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+  background: var(--fg-tint);
+}
+.tick {
+  position: absolute;
+  bottom: 0;
+  width: 2px;
+  height: 1.15rem;
+  margin-left: -1px;
+  background: var(--fg-ink);
+}
+.daySun {
+  position: absolute;
+  top: 0;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-left: -0.425rem;
+  border-radius: 50%;
+  background: var(--pebl-teal);
+}
+.dayAxis,
+.axis {
+  position: relative;
+  height: 1.3rem;
+  font-size: 0.72rem;
+  color: var(--fg-muted);
+}
+.dayAxis span,
+.axis span {
+  position: absolute;
+  top: 0.2rem;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.root .sum {
+  margin: 0.2rem 0 0.25rem;
+  font-size: 1rem;
+}
+
+.budget {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  grid-template-areas: 'icon text' 'icon meter';
+  align-items: center;
+  column-gap: 0.8rem;
+  row-gap: 0.5rem;
+  margin: 0.75rem 0 0.9rem;
+  padding: 0.75rem 0.8rem;
+  border: 1px solid var(--fg-line);
+  border-radius: 12px;
+}
+.budget .icon {
+  grid-area: icon;
+}
+.budgetText {
+  grid-area: text;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+.budgetText span {
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+.meter {
+  grid-area: meter;
+  position: relative;
+  height: 0.9rem;
+  border-radius: 6px;
+  background: var(--fg-tint);
+  overflow: hidden;
+}
+.meter span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 6px;
+  background: var(--fg-accent);
+}
+.over {
+  border: 2px solid var(--fg-ink);
+}
+.over .meter span {
+  background: repeating-linear-gradient(135deg, var(--fg-accent) 0 6px, var(--fg-card) 6px 9px);
+}
+.root .warn {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.warn .icon,
+.msg .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.root .msg {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.8rem;
+  border: 2px solid var(--fg-ink);
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.root .foot {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+
+/* ---------- before you deploy ---------- */
+
+.root .checks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--fg-line);
+  border-radius: 14px;
+  background: var(--fg-card);
+  overflow: hidden;
+}
+.root .check {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) 1.5rem 1.85rem;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid var(--fg-line);
+}
+.root .check:first-child {
+  border-top: 0;
+}
+.check .more {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.checkText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.35;
+  cursor: pointer;
+}
+.checkText strong {
+  font-size: 1rem;
+}
+.checkText span {
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+.box {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 1.85rem;
+  height: 1.85rem;
+  margin: 0;
+  border: 2px solid var(--fg-accent);
+  border-radius: 8px;
+  background: var(--fg-card);
+  cursor: pointer;
+}
+.box:checked {
+  background: var(--fg-accent) var(--fg-tick-svg) center / 1.1rem no-repeat;
+}
+
+.root .after {
+  margin: 0.7rem 0 0;
+  font-size: 0.9rem;
+}
+
+/* ---------- Limit Times by month ---------- */
+
+.yearCard {
+  padding-top: 0.9rem;
+}
+.section > .more {
+  margin: 0 0 0.8rem;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.82rem;
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.legend .legendArea {
+  font-weight: 700;
+  margin-left: auto;
+}
+.sw {
+  display: inline-block;
+  width: 1.4rem;
+  height: 0.7rem;
+  border-radius: 4px;
+}
+.swClear,
+.barClear {
+  background: var(--fg-bar-clear);
+}
+.swMurky,
+.barMurky {
+  background: var(--fg-bar-murky);
+}
+.barMurky {
+  box-shadow: 0 0 0 2px var(--fg-card);
+}
+
+.yr {
+  display: grid;
+  grid-template-columns: 2.3rem minmax(0, 1fr);
+  grid-template-areas: 'm track' '. times';
+  column-gap: 0.6rem;
+  align-items: center;
+  padding: 0.35rem 0.4rem;
+  border-radius: 8px;
+}
+.yrSel {
+  background: var(--fg-tint);
+  box-shadow: inset 3px 0 0 var(--fg-accent);
+}
+.yrSel .yrM {
+  font-weight: 700;
+}
+.yrM {
+  grid-area: m;
+  font-size: 0.85rem;
+}
+.track {
+  grid-area: track;
+  position: relative;
+  height: 0.85rem;
+}
+.axis {
+  grid-area: track;
+  height: 1.2rem;
+  font-size: 0.7rem;
+}
+.grid {
+  position: absolute;
+  top: -0.35rem;
+  bottom: -0.35rem;
+  width: 1px;
+  background: var(--fg-grid);
+}
+.bar {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 4px;
+}
+.times {
+  grid-area: times;
+  display: grid;
+  grid-template-columns: 7.6rem auto;
+}
+.yrT {
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+.yrT em {
+  margin-right: 0.2rem;
+  font-style: normal;
+  color: var(--fg-muted);
+}
+.yrT.low {
+  color: var(--fg-muted);
+}
+.yrHead {
+  padding-bottom: 0;
+}
+.yrHead .times {
+  display: none;
+}
+
+.root .note {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+
+/* ---------- wider screens ---------- */
+
+@container (min-width: 640px) {
+  .root .h2 {
+    font-size: 1.6rem;
+  }
+  .card {
+    padding: 1.35rem 1.4rem;
+  }
+  .controls {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.35fr);
+    grid-template-areas: 'area area water' 'date days water';
+    align-items: start;
+  }
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+    padding: 0;
+    background: none;
+  }
+  .tile {
+    grid-template-columns: 1fr;
+    grid-template-areas: 'icon' 'name' 'value' 'sub';
+    align-items: start;
+    row-gap: 0.2rem;
+    padding: 0.8rem 0.85rem 0.85rem;
+    border-top: 0;
+    border-radius: 12px;
+    background: var(--fg-tint);
+  }
+  .tile .icon {
+    margin-bottom: 0.3rem;
+  }
+  .tileValue {
+    padding-left: 0;
+    text-align: left;
+    font-size: 1.45rem;
+  }
+  .budget {
+    grid-template-columns: 2rem minmax(0, 1fr) minmax(6rem, 40%);
+    grid-template-areas: 'icon text meter';
+    row-gap: 0;
+  }
+  .root .check {
+    padding: 0.9rem 1.25rem;
+  }
+  .yr {
+    grid-template-columns: 2.6rem minmax(0, 1fr) 15.6rem;
+    grid-template-areas: 'm track times';
+    padding: 0.3rem 0.5rem;
+  }
+  .times {
+    grid-template-columns: 7.8rem 7.8rem;
+    padding-left: 0.6rem;
+  }
+  .yrT em {
+    display: none;
+  }
+  .yrHead .times {
+    display: grid;
+  }
+  .yrH {
+    font-size: 0.74rem;
+    font-weight: 700;
+  }
+}
+
+@container (min-width: 880px) {
+  .tiles {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* the narrowest phones: each month's two times on their own lines */
+@container (max-width: 339px) {
+  .times {
+    grid-template-columns: auto;
+  }
+}
