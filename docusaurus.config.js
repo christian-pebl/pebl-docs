@@ -23,6 +23,7 @@ const config = {
   trailingSlash: true,
 
   // Self-hosted fonts, as on www.pebl-cic.co.uk: fetch the heading and body fonts early so text settles sooner.
+  // These must be the same files the @font-face rules in src/css/custom.css load (see the note there).
   headTags: [
     {
       tagName: 'link',
