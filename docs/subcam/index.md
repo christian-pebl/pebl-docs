@@ -43,6 +43,7 @@ The SubCam is an autonomous underwater camera. You set it up once on your phone 
 
 * [Hardware, LEDs and charging](./hardware.md)
 * [Connect and configure](./connect-and-configure.md)
+* [Schedule field guide](./schedule-field-guide.mdx): settings for good footage, by area and deploy date
 * [Operating and retrieving data](./operating.md)
 * [Specification](./specification.md)
 * [Maintenance](./maintenance.md)

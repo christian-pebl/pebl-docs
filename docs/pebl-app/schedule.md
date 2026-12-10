@@ -35,6 +35,8 @@ Custom Schedule lets you define each wake event yourself. Press **Add schedule**
 
 Add as many rows as you need (each row has a delete button), then press **Save and start logging**.
 
+For SubCam settings that suit your area and the time of year, see the [Schedule field guide](../subcam/schedule-field-guide.mdx).
+
 :::tip
 Plan the schedule against the device's recording budget (up to 15 hours of video on the SubCam). Short, frequent clips stretch a deployment across weeks. Long or continuous capture uses the budget quickly.
 :::
