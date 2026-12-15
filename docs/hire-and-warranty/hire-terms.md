@@ -10,7 +10,7 @@ These Hire Terms and Conditions ("Terms") govern the hire of equipment from Plan
 
 **Version:** 3
 
-**Effective date:** 16 December 2026
+**Effective date:** 15 December 2026
 
 :::info[These Terms plus your Hire Confirmation]
 The equipment, hire period, charges and delivery address for your hire are set out in a **Hire Confirmation** that we send you. This is usually a link to a hire page on our website, or a hire agreement document. The Hire Confirmation and these Terms together form the agreement between us. Where they differ, the Hire Confirmation wins.

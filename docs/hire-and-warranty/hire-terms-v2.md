@@ -7,7 +7,7 @@ unlisted: true
 # Hire Terms and Conditions, version 2
 
 :::note[Archived version]
-This is version 2 of our Hire Terms, in force from 11 December 2026 to 15 December 2026. It applies to hires confirmed in that period. Hires confirmed from 16 December 2026 use the [current Hire Terms](./hire-terms.md). We keep every version published at its own address and do not change it.
+This is version 2 of our Hire Terms, in force from 11 December 2026 to 14 December 2026. It applies to hires confirmed in that period. Hires confirmed from 15 December 2026 use the [current Hire Terms](./hire-terms.md). We keep every version published at its own address and do not change it.
 :::
 
 These Hire Terms and Conditions ("Terms") govern the hire of equipment from Plant Ecology Beyond Land (PEBL) CIC, company number 12076622, of 29 Glan Yr Afon Road, Sketty, Swansea, SA2 9JA, United Kingdom ("PEBL", "we", "us").
