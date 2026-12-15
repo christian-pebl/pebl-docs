@@ -8,15 +8,15 @@ sidebar_position: 1
 
 These Hire Terms and Conditions ("Terms") govern the hire of equipment from Plant Ecology Beyond Land (PEBL) CIC, company number 12076622, of 29 Glan Yr Afon Road, Sketty, Swansea, SA2 9JA, United Kingdom ("PEBL", "we", "us").
 
-**Version:** 2
+**Version:** 3
 
-**Effective date:** 11 December 2026
+**Effective date:** 16 December 2026
 
 :::info[These Terms plus your Hire Confirmation]
 The equipment, hire period, charges and delivery address for your hire are set out in a **Hire Confirmation** that we send you. This is usually a link to a hire page on our website, or a hire agreement document. The Hire Confirmation and these Terms together form the agreement between us. Where they differ, the Hire Confirmation wins.
 :::
 
-Earlier versions: [version 1](./hire-terms-v1.md) (22 June 2026).
+Earlier versions: [version 1](./hire-terms-v1.md) (22 June 2026), [version 2](./hire-terms-v2.md) (11 December 2026).
 
 ## 1. Definitions
 
@@ -65,7 +65,7 @@ Earlier versions: [version 1](./hire-terms-v1.md) (22 June 2026).
 
 5.1 The Hire Fee and any carriage, insurance and VAT are stated on your Hire Confirmation.
 
-5.2 Unless your Hire Confirmation says otherwise, we invoice the Hire Fee when the agreement is made. You pay it by bank transfer within 14 days of the invoice date, and in any event before we dispatch. Our bank details are on our invoice only.
+5.2 Unless your Hire Confirmation says otherwise, we invoice the Hire Fee when the agreement is made. You pay it by bank transfer within 30 days of the invoice date, and in any event before we dispatch. Our bank details are on our invoice only.
 
 5.3 The Hire Fee is not refundable, except under clause 12.
 

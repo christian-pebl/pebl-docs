@@ -23,11 +23,12 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(HERE, '..', 'docs', 'hire-and-warranty')
-CURRENT = 2
+CURRENT = 3
 FROZEN = {
     # version: sha256 of the body, as published
     1: '24815ec16fade65a8d74181e828711e70786811206b5319382bffc21422a61a8',
     2: '720c418f5dcd63547e225d4541de8ed1bc8cc546c29654d6b1034fbcbc70c906',
+    3: '6933dd031e2acf078441bca554d40a21484620b4de69d39d1a7db5aab179025f',
 }
 
 fails = []
